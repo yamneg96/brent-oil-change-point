@@ -1,0 +1,23 @@
+
+---
+
+## ✅ `.gitignore`
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Venv
+.venv/
+
+# React/Vite
+dashboard/frontend/node_modules/
+dist/
+.env
+
+# Data outputs
+data/processed/
